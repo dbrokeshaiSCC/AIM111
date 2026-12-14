@@ -6,9 +6,12 @@ Educational analysis of the Wisconsin Diagnostic Breast Cancer dataset. Not for 
 ## Setup (Windows, Python 3.11 or 3.12 recommended)
 Open PowerShell in the extracted project directory:
 ```powershell
-py -3.12 -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements-notebook.txt
-.\.venv\Scripts\python.exe -m streamlit run app.py
+py -0p
+py -3.11 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+python -m pip install -r requirements.txt
+python -m streamlit run app.py
 ```
 Open http://localhost:8501 if the browser does not launch. Stop with Ctrl+C. For app-only setup, install `requirements.txt` instead. On macOS/Linux use `python3 -m venv .venv` and `.venv/bin/python`.
 
