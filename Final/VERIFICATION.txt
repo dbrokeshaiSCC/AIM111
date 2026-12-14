@@ -1,0 +1,90 @@
+BREAST CANCER FINAL PROJECT — VERIFICATION
+UTC timestamp: 2026-12-14T17:52:38.283874+00:00
+Python: 3.11.7 | C:\Users\Dev\AppData\Local\Programs\Python\Python311\python.exe
+Project: C:\Users\Dev\Courses\Fall2026\AIM111\Project\Breast_Cancer_Final_Project\Breast_Cancer_Final_Project
+Python syntax compilation: PASS — analysis_core.py, app.py, test_project.py, generate_verification.py
+test_data_and_filters (test_project.ProjectTests.test_data_and_filters) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.619s
+
+OK
+Unit test test_data_and_filters: PASS
+test_metrics (test_project.ProjectTests.test_metrics) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.062s
+
+OK
+Unit test test_metrics: PASS
+test_streamlit (test_project.ProjectTests.test_streamlit) ... 2026-12-14 09:52:47.457 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 9.442s
+
+OK
+Unit test test_streamlit: PASS
+Notebook fresh execution: PASS — 17 cells, 8 code cells
+Section 6 reproducibility: PASS — PASS: reproducible split, predictions, metrics, training-only scaling and confusion matrix.
+Section 8 parity: PASS — PASS: application analysis matches notebook metrics, predictions and confusion matrix; filter counts verified.
+Source: breast_cancer_dataset.csv
+Versions: pandas 2.2.3 | scikit-learn 1.8.0
+
+Duplicate rows: 0
+Schema, values and target mapping verified against reference; no cleaning required.
+
+C:\Users\Dev\AppData\Local\Temp\ipykernel_2168\95318109.py:22: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+
+Strongest absolute correlation: worst concave points
+Closest to zero: symmetry error
+
+C:\Users\Dev\AppData\Local\Temp\ipykernel_2168\1567283278.py:6: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  ax.set_title('Feature and target correlation matrix'); plt.tight_layout(); plt.show()
+C:\Users\Dev\AppData\Local\Temp\ipykernel_2168\1567283278.py:9: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  target_corr.plot.barh(ax=ax, color='#297b91'); ax.set(xlabel='Pearson r with target (1 = benign)', title='Feature correlations with diagnosis code'); plt.tight_layout(); plt.show()
+
+C:\Users\Dev\AppData\Local\Temp\ipykernel_2168\1826690850.py:8: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.tight_layout(); plt.show()
+
+Training samples: 398 | Test samples: 171
+Held-out accuracy: 98.2456%
+
+TP=62, FN=2, FP=1, TN=106 (malignant positive)
+2 malignant cases predicted benign; 1 benign cases predicted malignant.
+
+C:\Users\Dev\AppData\Local\Temp\ipykernel_2168\3637516302.py:14: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  axes[1].bar_label(axes[1].containers[0], fmt='%.3f'); plt.tight_layout(); plt.show()
+
+C:\Users\Dev\AppData\Local\Temp\ipykernel_2168\3637516302.py:22: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  ax.set_title('Actual versus predicted test counts'); plt.show()
+
+PASS: reproducible split, predictions, metrics, training-only scaling and confusion matrix.
+Observed test accuracy 98.25%; malignant F1 0.9764.
+Errors: 3 of 171 test observations.
+
+PASS: application analysis matches notebook metrics, predictions and confusion matrix; filter counts verified.
+Streamlit live server: PASS — Local HTTP health endpoint responded; AppTest separately checks app execution
+2026-12-14 09:53:06.903 Uvicorn server started on 127.0.0.1:53827
+
+  You can now view your Streamlit app in your browser.
+
+  URL: http://127.0.0.1:53827
+
+MANUAL CHECKS (not performed by this script)
+PENDING: Browser visual inspection of charts, labels and controls.
+PENDING: Streamlit Cloud deployment and public URL verification, if required.
+PENDING: Canvas submission and receipt confirmation.
+
+AUTOMATED VERIFICATION SUMMARY
+Python syntax compilation: PASS
+Unit test test_data_and_filters: PASS
+Unit test test_metrics: PASS
+Unit test test_streamlit: PASS
+Notebook fresh execution: PASS
+Section 6 reproducibility: PASS
+Section 8 parity: PASS
+Streamlit live server: PASS
+PASS: 8 | FAIL: 0 | SKIPPED: 0
+Overall automated status: PASS
