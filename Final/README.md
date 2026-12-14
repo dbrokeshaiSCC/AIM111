@@ -17,16 +17,9 @@ Open http://localhost:8501 if the browser does not launch. Stop with Ctrl+C. For
 
 ## Launch Streamlit Application
 
-```
 ## Live Streamlit Application
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://aim111-breast-cancer.streamlit.app/)
-
-Launch the Breast Cancer Detection and Data Analysis application.
-
-
-```
-
+[![Streamlit](https://img.shields.io/badge/Streamlit-Launch_App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://aim111-breast-cancer.streamlit.app/)
 
 
 ## Expected results
