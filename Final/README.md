@@ -15,6 +15,28 @@ python.exe -m streamlit run app.py
 
 Open http://localhost:8501 if the browser does not launch. Stop with Ctrl+C. For app-only setup, install `requirements.txt` instead. On macOS/Linux use `python3 -m venv .venv` and `.venv/bin/python`.
 
+## Launch Streamlit Application
+
+```
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://aim111-breast-cancer.streamlit.app/)
+
+Breast Cancer Detection and Data Analysis Using Machine Learning.
+
+AIM111 | Final Project | Educational use only.
+
+Not a clinical diagnostic tool.
+
+```
+## Expected results
+
+```
+GitHub project	https://github.com/dbrokeshaiSCC/AIM111/tree/main/Final
+Public Streamlit application	https://aim111-breast-cancer.streamlit.app/
+Local development	http://localhost:8501
+Network development	http://192.168.1.76:8501
+The GitHub and public Streamlit URLs above are proposed destinations, not verified live deployments.
+```
+
 ## Dashboard
 
 - Dataset Overview: 569 observations, 30 features, quality checks, class counts, schema and summary statistics.
